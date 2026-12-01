@@ -103,10 +103,11 @@ export function HomePage() {
             <p className="eyebrow eyebrow-light">Here for the invitation?</p>
             <h2 id="guest-title">Your invitation is waiting in Wedspace.</h2>
             <p>
-              If a couple has shared a Wedspace invite with you, download the app and choose the
-              guest invitation option. Enter the private code from your invite to view the details
-              and RSVP—no account is needed.
+              If a couple has shared a Wedspace invite with you, you can RSVP here with your private
+              code—no app download or account is needed. Prefer the app? Open your invitation there
+              to see the full design and guest features.
             </p>
+            <p><Link className="text-link-light" to="/guest-rsvp/">RSVP online with your invitation code <span aria-hidden="true">→</span></Link></p>
             <Link className="text-link-light" to="/wedspace-support/">
               Need a hand? Visit support <span aria-hidden="true">→</span>
             </Link>

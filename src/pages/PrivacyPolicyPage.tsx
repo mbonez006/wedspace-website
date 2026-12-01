@@ -6,7 +6,7 @@ export function PrivacyPolicyPage() {
     <>
       <PageMeta
         title="Wedspace Privacy Policy"
-        description="Privacy Policy for the Wedspace wedding-planning app, operated by OLUASHIRU LTD."
+        description="Privacy Policy for the Wedspace wedding-planning app and account-free guest RSVP service, operated by OLUASHIRU LTD."
       />
       <section className="document-page shell">
         <div className="document-intro">
@@ -16,7 +16,7 @@ export function PrivacyPolicyPage() {
             This notice explains how Wedspace handles personal information when you plan a wedding,
             collaborate with a wedding team, or use a guest invitation.
           </p>
-          <p className="updated"><time dateTime="2026-11-19">Effective 19 November 2026</time></p>
+          <p className="updated"><time dateTime="2026-12-01">Effective 1 December 2026</time></p>
         </div>
 
         <div className="policy-layout">
@@ -45,9 +45,10 @@ export function PrivacyPolicyPage() {
                 personal information described in this notice.
               </p>
               <p>
-                This notice applies to the Wedspace mobile app and its account-free wedding guest
-                invitation experience. It does not describe separate websites or services that may
-                be linked from the app.
+                This notice applies to the Wedspace mobile app, account-free guest invitations and
+                RSVP pages on the Wedspace website, and the personal information handled through
+                those services. Separate third-party websites or services linked from Wedspace have
+                their own privacy notices.
               </p>
               <p>
                 Wedspace is offered worldwide, with a focus on the United Kingdom and Europe. Where
