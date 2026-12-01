@@ -49,10 +49,16 @@ export function HomePage() {
           <p className="hero-note">
             Choose the app store for your phone. Available for iPhone and Android.
           </p>
-          <p className="hero-rsvp">
-            Just want to confirm your RSVP? <Link to="/guest-rsvp/">Reply online instead</Link> — no
-            app download or account needed.
-          </p>
+          <div className="hero-rsvp">
+            <div className="hero-rsvp-copy">
+              <strong>Only here to RSVP?</strong>
+              <p>Confirm your reply online using the invitation code from the couple.</p>
+              <span className="hero-rsvp-note">No app download or account needed.</span>
+            </div>
+            <Link className="hero-rsvp-action" to="/guest-rsvp/">
+              RSVP online <span aria-hidden="true">→</span>
+            </Link>
+          </div>
         </div>
         <div className="hero-art-frame">
           <picture>
