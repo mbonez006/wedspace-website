@@ -1,0 +1,21 @@
+import { Route, Routes } from "react-router-dom";
+import { SiteLayout } from "./components/SiteLayout";
+import { AccountDeletionPage } from "./pages/AccountDeletionPage";
+import { HomePage } from "./pages/HomePage";
+import { NotFoundPage } from "./pages/NotFoundPage";
+import { PrivacyPolicyPage } from "./pages/PrivacyPolicyPage";
+import { SupportPage } from "./pages/SupportPage";
+
+export default function App() {
+  return (
+    <Routes>
+      <Route element={<SiteLayout />}>
+        <Route index element={<HomePage />} />
+        <Route path="wedspace-support" element={<SupportPage />} />
+        <Route path="wedspace-privacy-policy" element={<PrivacyPolicyPage />} />
+        <Route path="wedspace-delete-account" element={<AccountDeletionPage />} />
+        <Route path="*" element={<NotFoundPage />} />
+      </Route>
+    </Routes>
+  );
+}
