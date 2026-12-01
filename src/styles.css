@@ -275,6 +275,21 @@ h3 {
   font-size: 11px;
 }
 
+.hero-rsvp {
+  max-width: 485px;
+  margin: 19px 0 0;
+  padding-left: 14px;
+  border-left: 2px solid var(--gold);
+  color: var(--ink-soft);
+  font-size: 13px;
+  line-height: 1.55;
+}
+
+.hero-rsvp a {
+  font-weight: 750;
+  text-underline-offset: 3px;
+}
+
 .hero-art-frame {
   position: relative;
   display: grid;
@@ -475,6 +490,51 @@ h3 {
   font-size: 15px;
 }
 
+.guest-capabilities {
+  display: grid;
+  gap: 12px;
+  margin: 0 0 24px;
+  padding: 0;
+  color: #e6ece7;
+  font-size: 13px;
+  line-height: 1.55;
+  list-style: none;
+}
+
+.guest-capabilities li {
+  position: relative;
+  padding-left: 25px;
+}
+
+.guest-capabilities li::before {
+  position: absolute;
+  top: 0;
+  left: 0;
+  color: #e4cc99;
+  content: "✓";
+  font-weight: 750;
+}
+
+.guest-copy > p.guest-web-rsvp {
+  margin-bottom: 15px;
+  padding: 13px 15px;
+  border: 1px solid rgba(245, 238, 220, 0.32);
+  border-radius: 12px;
+  background: rgba(255, 254, 250, 0.08);
+  color: #f7f5ef;
+  font-size: 13px;
+}
+
+.guest-web-rsvp a {
+  color: #f4e5bd;
+  font-weight: 750;
+  text-underline-offset: 3px;
+}
+
+.guest-support-link {
+  display: inline-block;
+}
+
 .text-link-light {
   color: #f4e5bd;
   font-size: 13px;
@@ -500,7 +560,7 @@ h3 {
 
 .guest-steps li {
   display: flex;
-  align-items: center;
+  align-items: flex-start;
   gap: 15px;
   padding: 19px 0;
 }
@@ -536,6 +596,27 @@ h3 {
   margin-top: 2px;
   color: #becdc2;
   font-size: 11px;
+}
+
+.guest-download > .eyebrow {
+  margin: 0 0 14px;
+}
+
+.store-badges-compact {
+  gap: 7px;
+  margin-top: 11px;
+}
+
+.store-badges-compact .store-badge {
+  min-height: 38px;
+}
+
+.store-badges-compact .app-store-badge img {
+  width: 119px;
+}
+
+.store-badges-compact .play-store-badge img {
+  width: 128px;
 }
 
 .download-section {

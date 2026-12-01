@@ -30,24 +30,28 @@ export function HomePage() {
   return (
     <>
       <PageMeta
-        title="Wedspace — Plan your wedding. Keep the joy."
-        description="Plan your wedding with Wedspace: a calm shared space for checklists, budgets, guests, invitations and the details that make your day yours."
+        title="Wedspace — Your wedding invitation, all in one place"
+        description="Open your Wedspace wedding invitation, see the details shared by the couple, RSVP, and share photos. Download the app or reply online without an account."
       />
       <section className="home-hero shell" aria-labelledby="home-title">
         <div className="hero-copy">
-          <p className="eyebrow">Made for the moments that matter</p>
+          <p className="eyebrow">Welcome to Wedspace</p>
           <h1 id="home-title">
-            Plan your wedding.
+            Your wedding invite,
             <br />
-            <em>Keep the joy.</em>
+            <em>all in one place.</em>
           </h1>
           <p className="hero-lede">
-            Every detail, together in one calm, beautifully organised space. Make room for the
-            people and moments that make your day yours.
+            Wedspace is the app for your wedding invitation. Open the invite from the couple to see
+            the details they have shared and be part of the celebration.
           </p>
           <StoreBadges />
           <p className="hero-note">
-            Available for iPhone and Android. Store availability may vary by region.
+            Choose the app store for your phone. Available for iPhone and Android.
+          </p>
+          <p className="hero-rsvp">
+            Just want to confirm your RSVP? <Link to="/guest-rsvp/">Reply online instead</Link> — no
+            app download or account needed.
           </p>
         </div>
         <div className="hero-art-frame">
@@ -66,11 +70,64 @@ export function HomePage() {
         </div>
       </section>
 
+      <section className="guest-section" aria-labelledby="guest-title">
+        <div className="shell guest-grid">
+          <div className="guest-copy">
+            <p className="eyebrow eyebrow-light">For wedding guests</p>
+            <h2 id="guest-title">More than an invitation.</h2>
+            <p>
+              With the Wedspace app, your invitation can keep the useful details and ways to join in
+              together:
+            </p>
+            <ul className="guest-capabilities">
+              <li>View the invitation design and wedding details shared by the couple.</li>
+              <li>RSVP for yourself and other guests linked to your invitation.</li>
+              <li>Share dietary requirements or allergies with your reply.</li>
+              <li>Add photos to the wedding collection when a shared album is available.</li>
+            </ul>
+            <p className="guest-web-rsvp">
+              Not interested in downloading the app? <Link to="/guest-rsvp/">Confirm your RSVP on
+              the web</Link> with your invitation code—no app or account required.
+            </p>
+            <Link className="text-link-light guest-support-link" to="/wedspace-support/">
+              Need a hand? Visit support <span aria-hidden="true">→</span>
+            </Link>
+          </div>
+          <div className="guest-download">
+            <p className="eyebrow eyebrow-light">Get started in three steps</p>
+            <ol className="guest-steps">
+              <li>
+                <span>1</span>
+                <div>
+                  <strong>Download Wedspace</strong>
+                  <small>Choose the app store for your phone.</small>
+                  <StoreBadges compact />
+                </div>
+              </li>
+              <li>
+                <span>2</span>
+                <div>
+                  <strong>Choose guest invitation</strong>
+                  <small>Open the invitation the couple shared with you.</small>
+                </div>
+              </li>
+              <li>
+                <span>3</span>
+                <div>
+                  <strong>Enter your invitation code</strong>
+                  <small>Use the private code from the couple.</small>
+                </div>
+              </li>
+            </ol>
+          </div>
+        </div>
+      </section>
+
       <section className="section features-section" id="the-app" aria-labelledby="features-title">
         <div className="shell">
           <div className="section-heading">
-            <p className="eyebrow">A little more room for what matters</p>
-            <h2 id="features-title">One thoughtful space for it all.</h2>
+            <p className="eyebrow">For the couple and their team</p>
+            <h2 id="features-title">One thoughtful space for the whole celebration.</h2>
             <p>
               From the first checklist to the last dance, Wedspace helps keep the planning connected
               and the joy in view.
@@ -94,47 +151,6 @@ export function HomePage() {
             Start with the essentials for free. An optional one-time Wedding Pass unlocks more tools
             when you need them.
           </p>
-        </div>
-      </section>
-
-      <section className="guest-section" aria-labelledby="guest-title">
-        <div className="shell guest-grid">
-          <div className="guest-copy">
-            <p className="eyebrow eyebrow-light">Here for the invitation?</p>
-            <h2 id="guest-title">Your invitation is waiting in Wedspace.</h2>
-            <p>
-              If a couple has shared a Wedspace invite with you, you can RSVP here with your private
-              code—no app download or account is needed. Prefer the app? Open your invitation there
-              to see the full design and guest features.
-            </p>
-            <p><Link className="text-link-light" to="/guest-rsvp/">RSVP online with your invitation code <span aria-hidden="true">→</span></Link></p>
-            <Link className="text-link-light" to="/wedspace-support/">
-              Need a hand? Visit support <span aria-hidden="true">→</span>
-            </Link>
-          </div>
-          <ol className="guest-steps">
-            <li>
-              <span>1</span>
-              <div>
-                <strong>Get Wedspace</strong>
-                <small>Choose the store for your phone.</small>
-              </div>
-            </li>
-            <li>
-              <span>2</span>
-              <div>
-                <strong>Open your invitation</strong>
-                <small>Select the guest invitation option.</small>
-              </div>
-            </li>
-            <li>
-              <span>3</span>
-              <div>
-                <strong>Enter your private code</strong>
-                <small>Use the code the couple shared with you.</small>
-              </div>
-            </li>
-          </ol>
         </div>
       </section>
 
