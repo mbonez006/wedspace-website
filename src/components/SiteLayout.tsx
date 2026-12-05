@@ -3,6 +3,7 @@ import { Link, NavLink, Outlet } from "react-router-dom";
 const informationLinks = [
   { to: "/wedspace-support/", label: "Support" },
   { to: "/wedspace-privacy-policy/", label: "Privacy" },
+  { to: "/wedspace-terms-of-service/", label: "Terms of Service" },
   { to: "/wedspace-delete-account/", label: "Account deletion" },
 ];
 

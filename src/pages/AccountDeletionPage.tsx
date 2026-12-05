@@ -195,6 +195,7 @@ export function AccountDeletionPage() {
         <nav className="related-links" aria-label="Wedspace information">
           <Link to="/wedspace-support/">Contact support</Link>
           <Link to="/wedspace-privacy-policy/">Privacy Policy</Link>
+          <Link to="/wedspace-terms-of-service/">Terms of Service</Link>
           <Link to="/">Back to Wedspace home</Link>
         </nav>
       </section>

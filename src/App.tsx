@@ -6,6 +6,7 @@ import { HomePage } from "./pages/HomePage";
 import { NotFoundPage } from "./pages/NotFoundPage";
 import { PrivacyPolicyPage } from "./pages/PrivacyPolicyPage";
 import { SupportPage } from "./pages/SupportPage";
+import { TermsOfServicePage } from "./pages/TermsOfServicePage";
 
 export default function App() {
   return (
@@ -15,6 +16,7 @@ export default function App() {
         <Route path="guest-rsvp" element={<GuestRsvpPage />} />
         <Route path="wedspace-support" element={<SupportPage />} />
         <Route path="wedspace-privacy-policy" element={<PrivacyPolicyPage />} />
+        <Route path="wedspace-terms-of-service" element={<TermsOfServicePage />} />
         <Route path="wedspace-delete-account" element={<AccountDeletionPage />} />
         <Route path="*" element={<NotFoundPage />} />
       </Route>

@@ -97,6 +97,7 @@ export function SupportPage() {
         </div>
         <nav className="related-links" aria-label="Wedspace information">
           <Link to="/wedspace-privacy-policy/">Privacy Policy</Link>
+          <Link to="/wedspace-terms-of-service/">Terms of Service</Link>
           <Link to="/wedspace-delete-account/">Delete your account</Link>
           <Link to="/">Back to Wedspace home</Link>
         </nav>

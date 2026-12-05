@@ -291,6 +291,10 @@ export function PrivacyPolicyPage() {
                 notice in the app or by another suitable means.
               </p>
               <p>
+                The terms for using Wedspace are set out in our{" "}
+                <Link to="/wedspace-terms-of-service/">Terms of Service</Link>.
+              </p>
+              <p>
                 <strong>Data controller:</strong> OLUASHIRU LTD
                 <br />
                 <strong>Privacy requests:</strong>{" "}
